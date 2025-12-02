@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PowerZone Fitness Club</title>
+    <style>
+        /* Very minimal CSS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+        nav {
+            background: #f2f2f2;
+            text-align: center;
+            padding: 8px;
+        }
+        nav a {
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+            color: #333;
+        }
+        section {
+            padding: 15px 20px;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 6px;
+            font-size: 14px;
+            text-align: left;
+        }
+        .trainer, .plan, .blog-post {
+            border: 1px solid #ddd;
+            padding: 8px;
+            margin-bottom: 8px;
+        }
+        .small-heading {
+            font-weight: bold;
+            margin-bottom: 3px;
+        }
+        footer {
+            text-align: center;
+            background: #f2f2f2;
+            padding: 10px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PowerZone Fitness Club</h1>
+    <p>Stronger every day. Join the family.</p>
+</header>
+
+<nav>
+    <a href="#classes">Class Schedule</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#plans">Membership Plans</a>
+    <a href="#blog">Fitness Blog</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Class Schedule Section -->
+<section id="classes">
+    <h2>Class Schedule</h2>
+    <p>Check out our weekly group class timetable.</p>
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Morning</th>
+            <th>Afternoon</th>
+            <th>Evening</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>6:00 AM – Yoga</td>
+            <td>12:00 PM – HIIT</td>
+            <td>6:30 PM – Zumba</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>6:00 AM – Strength Training</td>
+            <td>1:00 PM – Core Blast</td>
+            <td>7:00 PM – Spinning</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>7:00 AM – Functional Fitness</td>
+            <td>12:30 PM – Pilates</td>
+            <td>6:30 PM – Boxing</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td>6:00 AM – Yoga</td>
+            <td>1:00 PM – HIIT</td>
+            <td>7:00 PM – CrossFit</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>6:30 AM – Strength Training</td>
+            <td>12:00 PM – Core Blast</td>
+            <td>6:30 PM – Zumba</td>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td>8:00 AM – Bootcamp</td>
+            <td>–</td>
+            <td>5:00 PM – Stretch & Relax</td>
+        </tr>
+        <tr>
+            <td>Sunday</td>
+            <td colspan="3">Rest Day / Open Gym 8:00 AM – 2:00 PM</td>
+        </tr>
+    </table>
+</section>
+
+<!-- Trainer Profiles Section -->
+<section id="trainers">
+    <h2>Trainer Profiles</h2>
+
+    <div class="trainer">
+        <div class="small-heading">Rahul Mehta – Head Coach</div>
+        <p>Certified Strength & Conditioning Specialist with 8+ years of experience.
+           Specializes in weight training, transformation programs, and athlete performance.</p>
+    </div>
+
+    <div class="trainer">
+        <div class="small-heading">Priya Sharma – Yoga & Mobility Coach</div>
+        <p>Expert in Hatha and Vinyasa yoga. Focuses on flexibility, posture correction, and stress relief.</p>
+    </div>
+
+    <div class="trainer">
+        <div class="small-heading">Aman Singh – HIIT & Functional Trainer</div>
+        <p>Specializes in high-intensity interval training, fat loss programs, and group workouts.</p>
+    </div>
+
+    <div class="trainer">
+        <div class="small-heading">Neha Verma – Nutrition & Wellness Coach</div>
+        <p>Provides personalized diet plans, habit coaching, and lifestyle guidance for long-term health.</p>
+    </div>
+</section>
+
+<!-- Membership Plans Section -->
+<section id="plans">
+    <h2>Membership Plans</h2>
+
+    <div class="plan">
+        <div class="small-heading">Basic Plan</div>
+        <p>• Access to gym floor<br>
+           • Timings: 9 AM – 5 PM<br>
+           • Monthly: ₹999</p>
+    </div>
+
+    <div class="plan">
+        <div class="small-heading">Standard Plan</div>
+        <p>• Full-day gym access<br>
+           • 2 group classes per week<br>
+           • Monthly: ₹1,499</p>
+    </div>
+
+    <div class="plan">
+        <div class="small-heading">Premium Plan</div>
+        <p>• Full-day gym access<br>
+           • Unlimited group classes<br>
+           • 1 personal training session per week<br>
+           • Monthly: ₹2,499</p>
+    </div>
+
+    <div class="plan">
+        <div class="small-heading">Personal Training Add-On</div>
+        <p>• One-on-one coaching<br>
+           • Custom workout plan<br>
+           • Nutrition guidance<br>
+           • Price based on number of sessions</p>
+    </div>
+</section>
+
+<!-- Blog Section -->
+<section id="blog">
+    <h2>Fitness Tips Blog</h2>
+
+    <div class="blog-post">
+        <div class="small-heading">1. Beginners Guide: How to Start Working Out</div>
+        <p>Start with 3 days a week, focus on full-body movements, warm up properly, and increase intensity slowly.
+           Consistency is more important than perfection.</p>
+    </div>
+
+    <div class="blog-post">
+        <div class="small-heading">2. 5 Simple Nutrition Habits for Fat Loss</div>
+        <p>Drink more water, include protein in every meal, reduce sugary drinks, add veggies to your plate,
+           and avoid late-night overeating.</p>
+    </div>
+
+    <div class="blog-post">
+        <div class="small-heading">3. Why Strength Training is Important</div>
+        <p>Strength training improves metabolism, protects joints, increases bone density, and makes everyday tasks easier.</p>
+    </div>
+
+    <div class="blog-post">
+        <div class="small-heading">4. Tips to Stay Motivated</div>
+        <p>Set small goals, track your progress, train with a friend, and remember why you started.</p>
+    </div>
+</section>
+
+<!-- Contact / Join Section -->
+<section id="contact">
+    <h2>Join PowerZone Fitness Club</h2>
+    <p>Fill this basic form to enquire about membership.</p>
+
+    <form>
+        <p>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" style="width: 250px; padding: 4px;">
+        </p>
+        <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="text" id="phone" name="phone" style="width: 250px; padding: 4px;">
+        </p>
+        <p>
+            <label for="plan-select">Interested Plan:</label><br>
+            <select id="plan-select" name="plan" style="width: 260px; padding: 4px;">
+                <option>Basic Plan</option>
+                <option>Standard Plan</option>
+                <option>Premium Plan</option>
+                <option>Personal Training</option>
+            </select>
+        </p>
+        <p>
+            <label for="message">Goals / Questions:</label><br>
+            <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        </p>
+        <p>
+            <button type="submit">Submit Enquiry</button>
+        </p>
+    </form>
+
+    <p><strong>Address:</strong> PowerZone Fitness Club, Main Street, Your City</p>
+    <p><strong>Phone:</strong> +91-9876543210 | <strong>Email:</strong> info@powerzonefitness.com</p>
+</section>
+
+<footer>
+    &copy; 2025 PowerZone Fitness Club. All rights reserved.
+</footer>
+
+</body>
+</html>
